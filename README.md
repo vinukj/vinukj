@@ -16,7 +16,7 @@
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-38BDF8?style=flat-square&labelColor=0D1117)](https://vinayjagtap.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live-38BDF8?style=flat-square&labelColor=0D1117)](https://jagtap.isdev.in/)
 [![GitHub](https://img.shields.io/badge/GitHub-vinukj-181717?style=flat-square&logo=github&labelColor=0D1117)](https://github.com/vinukj)
 
 [![Public Repos](https://img.shields.io/badge/Public%20Repos-39-38BDF8?style=flat-square&logo=git&labelColor=0D1117)](https://github.com/vinukj?tab=repositories)
