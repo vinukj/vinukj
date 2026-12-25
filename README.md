@@ -22,8 +22,8 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&labelColor=171310)](https://www.linkedin.com/in/vinayjagtap)
 
 [![Public Repos](https://img.shields.io/badge/Public%20Repos-42-C49A3F?style=flat-square&logo=git&labelColor=171310)](https://github.com/vinukj?tab=repositories)
-[![Private R&D Repos](https://img.shields.io/badge/Private%20R%26D%20Repos-38-A8B97F?style=flat-square&logo=lock&labelColor=171310)](https://github.com/vinukj?tab=repositories)
-[![Contributions](https://img.shields.io/badge/Contributions-332-C17A5C?style=flat-square&logo=githubactions&labelColor=171310)](https://github.com/vinukj)
+[![Private R&D Repos](https://img.shields.io/badge/Private%20R%26D%20Repos-36-A8B97F?style=flat-square&logo=lock&labelColor=171310)](https://github.com/vinukj?tab=repositories)
+[![Contributions](https://img.shields.io/badge/Contributions-355-C17A5C?style=flat-square&logo=githubactions&labelColor=171310)](https://github.com/vinukj)
 [![Production Domains](https://img.shields.io/badge/Production%20Domains-6-C49A3F?style=flat-square&labelColor=171310)](https://vinayjagtap.vercel.app)
 
 </div>
@@ -149,7 +149,7 @@ Sports Intelligence · Autonomous Media
 
 | Public Repositories | Private R&D & Enterprise Repos | Contributions This Year |
 | :---: | :---: | :---: |
-| <!-- STATS:PUBLIC_REPOS -->42<!-- /STATS:PUBLIC_REPOS --> | <!-- STATS:PRIVATE_REPOS -->38<!-- /STATS:PRIVATE_REPOS --> | <!-- STATS:TOTAL_CONTRIBUTIONS -->332<!-- /STATS:TOTAL_CONTRIBUTIONS --> |
+| <!-- STATS:PUBLIC_REPOS -->42<!-- /STATS:PUBLIC_REPOS --> | <!-- STATS:PRIVATE_REPOS -->36<!-- /STATS:PRIVATE_REPOS --> | <!-- STATS:TOTAL_CONTRIBUTIONS -->355<!-- /STATS:TOTAL_CONTRIBUTIONS --> |
 
 *The private count matters more than the public one — most of this work ships under NDA. Live
 totals are published in [`stats.json`](./stats.json) by the daily **[Update GitHub Stats](https://github.com/vinukj/vinukj/actions/workflows/update-stats.yml)** workflow and consumed hourly (ISR) by the [portfolio](https://vinayjagtap.vercel.app#impact) — this profile and the site cross-check each other every day.*
