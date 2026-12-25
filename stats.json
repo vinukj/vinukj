@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T08:41:34.865995+00:00",
+  "generated_at": "2026-12-25T07:35:30.864121+00:00",
   "source": "github-graphql/viewer",
   "login": "vinukj",
   "name": "Vinay",
   "public_repositories": 42,
-  "private_repositories": 36,
-  "total_commit_contributions": 229,
+  "private_repositories": 38,
+  "total_commit_contributions": 332,
   "total_pull_request_contributions": 0,
-  "restricted_contributions_count": 125,
-  "total_contributions": 354
+  "restricted_contributions_count": 0,
+  "total_contributions": 332
 }
